@@ -111,3 +111,5 @@ InitTestScene*.unity*
 !/[Aa]ssets/JohnFarmer/Keyboard Keys & Mouse Sprites/Sprites/KeyboardKeys&Mouse/BlackVariant/D.png
 !/[Aa]ssets/JohnFarmer/Keyboard Keys & Mouse Sprites/Sprites/KeyboardKeys&Mouse/WhiteVariant/F.png
 !/[Aa]ssets/JohnFarmer/Keyboard Keys & Mouse Sprites/Sprites/KeyboardKeys&Mouse/BlackVariant/F.png
+
+*.psb
