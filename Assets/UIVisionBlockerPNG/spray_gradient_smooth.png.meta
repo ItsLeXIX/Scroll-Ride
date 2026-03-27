@@ -1,0 +1,6955 @@
+fileFormatVersion: 2
+guid: b365463ccbd959448a10f348063165fc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2805699497679649681
+    second: spray_gradient_smooth_0
+  - first:
+      213: -6615580599511434993
+    second: spray_gradient_smooth_1
+  - first:
+      213: -6098571786294026918
+    second: spray_gradient_smooth_2
+  - first:
+      213: 5957097336759238036
+    second: spray_gradient_smooth_3
+  - first:
+      213: 4171278687257681196
+    second: spray_gradient_smooth_4
+  - first:
+      213: -670630280260050010
+    second: spray_gradient_smooth_5
+  - first:
+      213: -4319051439887751763
+    second: spray_gradient_smooth_6
+  - first:
+      213: 5033448605143996583
+    second: spray_gradient_smooth_7
+  - first:
+      213: -5678893850023176995
+    second: spray_gradient_smooth_8
+  - first:
+      213: -5707352050127611412
+    second: spray_gradient_smooth_9
+  - first:
+      213: 7232370889069357244
+    second: spray_gradient_smooth_10
+  - first:
+      213: 9109350740015470299
+    second: spray_gradient_smooth_11
+  - first:
+      213: 4613201465622227937
+    second: spray_gradient_smooth_12
+  - first:
+      213: 3805425716965376292
+    second: spray_gradient_smooth_13
+  - first:
+      213: 1987994056584278381
+    second: spray_gradient_smooth_14
+  - first:
+      213: -5174142984161618425
+    second: spray_gradient_smooth_15
+  - first:
+      213: -3849940594228685749
+    second: spray_gradient_smooth_16
+  - first:
+      213: -4085622727247318049
+    second: spray_gradient_smooth_17
+  - first:
+      213: -5791519356123443758
+    second: spray_gradient_smooth_18
+  - first:
+      213: 6404520740200201143
+    second: spray_gradient_smooth_19
+  - first:
+      213: 7773660455086909924
+    second: spray_gradient_smooth_20
+  - first:
+      213: 3208874545567816332
+    second: spray_gradient_smooth_21
+  - first:
+      213: -2618411296273440229
+    second: spray_gradient_smooth_22
+  - first:
+      213: 6646309298863800234
+    second: spray_gradient_smooth_23
+  - first:
+      213: 5882077481400204515
+    second: spray_gradient_smooth_24
+  - first:
+      213: 611455082872208315
+    second: spray_gradient_smooth_25
+  - first:
+      213: -6015243587594343531
+    second: spray_gradient_smooth_26
+  - first:
+      213: 3245332160054952342
+    second: spray_gradient_smooth_27
+  - first:
+      213: 8926847144918305010
+    second: spray_gradient_smooth_28
+  - first:
+      213: 7821355358673207957
+    second: spray_gradient_smooth_29
+  - first:
+      213: -9210019485924461342
+    second: spray_gradient_smooth_30
+  - first:
+      213: 4021125652814053489
+    second: spray_gradient_smooth_31
+  - first:
+      213: 6784640752853509864
+    second: spray_gradient_smooth_32
+  - first:
+      213: 6051392328879278403
+    second: spray_gradient_smooth_33
+  - first:
+      213: -8612868945650819247
+    second: spray_gradient_smooth_34
+  - first:
+      213: -7170899459411745063
+    second: spray_gradient_smooth_35
+  - first:
+      213: -142997230655229136
+    second: spray_gradient_smooth_36
+  - first:
+      213: -1564553161211996138
+    second: spray_gradient_smooth_37
+  - first:
+      213: -6984585419647036050
+    second: spray_gradient_smooth_38
+  - first:
+      213: 395267080117925864
+    second: spray_gradient_smooth_39
+  - first:
+      213: 4330183284920903216
+    second: spray_gradient_smooth_40
+  - first:
+      213: -1532110952820151461
+    second: spray_gradient_smooth_41
+  - first:
+      213: -1716294136666966483
+    second: spray_gradient_smooth_42
+  - first:
+      213: 3189814364121769464
+    second: spray_gradient_smooth_43
+  - first:
+      213: -4225793497518126753
+    second: spray_gradient_smooth_44
+  - first:
+      213: 6042517713474704538
+    second: spray_gradient_smooth_45
+  - first:
+      213: 8291493839206264130
+    second: spray_gradient_smooth_46
+  - first:
+      213: -127251119564435649
+    second: spray_gradient_smooth_47
+  - first:
+      213: -1053184890878731734
+    second: spray_gradient_smooth_48
+  - first:
+      213: 1904791517191859678
+    second: spray_gradient_smooth_49
+  - first:
+      213: -3450010436708294209
+    second: spray_gradient_smooth_50
+  - first:
+      213: -4620934562869363423
+    second: spray_gradient_smooth_51
+  - first:
+      213: 8959515006641150549
+    second: spray_gradient_smooth_52
+  - first:
+      213: -1490254986006482922
+    second: spray_gradient_smooth_53
+  - first:
+      213: -7107246825207779857
+    second: spray_gradient_smooth_54
+  - first:
+      213: 3382180455129114513
+    second: spray_gradient_smooth_55
+  - first:
+      213: -6511439324509814959
+    second: spray_gradient_smooth_56
+  - first:
+      213: 1616779511136434998
+    second: spray_gradient_smooth_57
+  - first:
+      213: -3518204317701743097
+    second: spray_gradient_smooth_58
+  - first:
+      213: 3908719377650766854
+    second: spray_gradient_smooth_59
+  - first:
+      213: 6634133383850243179
+    second: spray_gradient_smooth_60
+  - first:
+      213: 8396355434053629393
+    second: spray_gradient_smooth_61
+  - first:
+      213: 4883421178630328309
+    second: spray_gradient_smooth_62
+  - first:
+      213: -2300439100170188564
+    second: spray_gradient_smooth_63
+  - first:
+      213: 668676828306068016
+    second: spray_gradient_smooth_64
+  - first:
+      213: -1779814549259979369
+    second: spray_gradient_smooth_65
+  - first:
+      213: 8953905755407237179
+    second: spray_gradient_smooth_66
+  - first:
+      213: 1437227210302496555
+    second: spray_gradient_smooth_67
+  - first:
+      213: 4977761355950774007
+    second: spray_gradient_smooth_68
+  - first:
+      213: -6500000569347649967
+    second: spray_gradient_smooth_69
+  - first:
+      213: -8019573070657011369
+    second: spray_gradient_smooth_70
+  - first:
+      213: 770423521798474648
+    second: spray_gradient_smooth_71
+  - first:
+      213: 5869039713760484346
+    second: spray_gradient_smooth_72
+  - first:
+      213: 1828470507550695941
+    second: spray_gradient_smooth_73
+  - first:
+      213: 5909971891441790098
+    second: spray_gradient_smooth_74
+  - first:
+      213: -6796266093753164608
+    second: spray_gradient_smooth_75
+  - first:
+      213: -5810688130885771972
+    second: spray_gradient_smooth_76
+  - first:
+      213: -6720412782225700348
+    second: spray_gradient_smooth_77
+  - first:
+      213: 1850350840588324819
+    second: spray_gradient_smooth_78
+  - first:
+      213: 5824969358702866234
+    second: spray_gradient_smooth_79
+  - first:
+      213: 5036055663122397453
+    second: spray_gradient_smooth_80
+  - first:
+      213: -6702147067212401904
+    second: spray_gradient_smooth_81
+  - first:
+      213: 554906653442288133
+    second: spray_gradient_smooth_82
+  - first:
+      213: 7421459060760024590
+    second: spray_gradient_smooth_83
+  - first:
+      213: 8536645483627621109
+    second: spray_gradient_smooth_84
+  - first:
+      213: -5318715228348543561
+    second: spray_gradient_smooth_85
+  - first:
+      213: 6675427858246317351
+    second: spray_gradient_smooth_86
+  - first:
+      213: 6654762200116323348
+    second: spray_gradient_smooth_87
+  - first:
+      213: 8967190894423455366
+    second: spray_gradient_smooth_88
+  - first:
+      213: 2035221096139978976
+    second: spray_gradient_smooth_89
+  - first:
+      213: 8879998252107330692
+    second: spray_gradient_smooth_90
+  - first:
+      213: -3653439318990422576
+    second: spray_gradient_smooth_91
+  - first:
+      213: 467494953052046112
+    second: spray_gradient_smooth_92
+  - first:
+      213: 8669354329383413674
+    second: spray_gradient_smooth_93
+  - first:
+      213: -4945854696481617310
+    second: spray_gradient_smooth_94
+  - first:
+      213: -3004838202811858458
+    second: spray_gradient_smooth_95
+  - first:
+      213: 5280944265259318226
+    second: spray_gradient_smooth_96
+  - first:
+      213: 5630486725169264062
+    second: spray_gradient_smooth_97
+  - first:
+      213: -1486708788017150303
+    second: spray_gradient_smooth_98
+  - first:
+      213: 1863807145490656104
+    second: spray_gradient_smooth_99
+  - first:
+      213: -8562482953363645316
+    second: spray_gradient_smooth_100
+  - first:
+      213: -62816360182965052
+    second: spray_gradient_smooth_101
+  - first:
+      213: 4190211459455499775
+    second: spray_gradient_smooth_102
+  - first:
+      213: 2622831723515394833
+    second: spray_gradient_smooth_103
+  - first:
+      213: 8058451141100573428
+    second: spray_gradient_smooth_104
+  - first:
+      213: -1505059748728179295
+    second: spray_gradient_smooth_105
+  - first:
+      213: 8346363254239027057
+    second: spray_gradient_smooth_106
+  - first:
+      213: -4621045578537741928
+    second: spray_gradient_smooth_107
+  - first:
+      213: 2235039708794700914
+    second: spray_gradient_smooth_108
+  - first:
+      213: 881891792818971354
+    second: spray_gradient_smooth_109
+  - first:
+      213: -5477956060611175189
+    second: spray_gradient_smooth_110
+  - first:
+      213: 2072468271262928743
+    second: spray_gradient_smooth_111
+  - first:
+      213: 2822662222451835260
+    second: spray_gradient_smooth_112
+  - first:
+      213: 532880148629834012
+    second: spray_gradient_smooth_113
+  - first:
+      213: 3547713322905865667
+    second: spray_gradient_smooth_114
+  - first:
+      213: 5058919326238811511
+    second: spray_gradient_smooth_115
+  - first:
+      213: -8370616979903271836
+    second: spray_gradient_smooth_116
+  - first:
+      213: -8652890150597187746
+    second: spray_gradient_smooth_117
+  - first:
+      213: -4580897289719620608
+    second: spray_gradient_smooth_118
+  - first:
+      213: 6672300157057780653
+    second: spray_gradient_smooth_119
+  - first:
+      213: 649784444790269647
+    second: spray_gradient_smooth_120
+  - first:
+      213: 8373137657878053685
+    second: spray_gradient_smooth_121
+  - first:
+      213: 1290607058483063389
+    second: spray_gradient_smooth_122
+  - first:
+      213: -4046698715159961321
+    second: spray_gradient_smooth_123
+  - first:
+      213: -3165368946920448349
+    second: spray_gradient_smooth_124
+  - first:
+      213: -8794011640867589510
+    second: spray_gradient_smooth_125
+  - first:
+      213: 2891622315061433485
+    second: spray_gradient_smooth_126
+  - first:
+      213: 5923456936738485217
+    second: spray_gradient_smooth_127
+  - first:
+      213: 6382182721364177628
+    second: spray_gradient_smooth_128
+  - first:
+      213: -5131408505921086858
+    second: spray_gradient_smooth_129
+  - first:
+      213: 434179214918026014
+    second: spray_gradient_smooth_130
+  - first:
+      213: 5726346004584561984
+    second: spray_gradient_smooth_131
+  - first:
+      213: 8665960038764580210
+    second: spray_gradient_smooth_132
+  - first:
+      213: -1610377749244328211
+    second: spray_gradient_smooth_133
+  - first:
+      213: -2751301171306114366
+    second: spray_gradient_smooth_134
+  - first:
+      213: -7600242836716399132
+    second: spray_gradient_smooth_135
+  - first:
+      213: 933034182418990524
+    second: spray_gradient_smooth_136
+  - first:
+      213: -908661743350437389
+    second: spray_gradient_smooth_137
+  - first:
+      213: 4826291082524664845
+    second: spray_gradient_smooth_138
+  - first:
+      213: -307243919387779665
+    second: spray_gradient_smooth_139
+  - first:
+      213: -6588963219821432324
+    second: spray_gradient_smooth_140
+  - first:
+      213: -191494840630629269
+    second: spray_gradient_smooth_141
+  - first:
+      213: -1713973713324220317
+    second: spray_gradient_smooth_142
+  - first:
+      213: -6835592381232597768
+    second: spray_gradient_smooth_143
+  - first:
+      213: -6600980087079782719
+    second: spray_gradient_smooth_144
+  - first:
+      213: -3618535262234109955
+    second: spray_gradient_smooth_145
+  - first:
+      213: -5425916091542943444
+    second: spray_gradient_smooth_146
+  - first:
+      213: -873829287560850981
+    second: spray_gradient_smooth_147
+  - first:
+      213: 1467210864439397192
+    second: spray_gradient_smooth_148
+  - first:
+      213: 2902715290497412757
+    second: spray_gradient_smooth_149
+  - first:
+      213: 8214925526664929365
+    second: spray_gradient_smooth_150
+  - first:
+      213: 1362445457344015137
+    second: spray_gradient_smooth_151
+  - first:
+      213: 1314577467386552046
+    second: spray_gradient_smooth_152
+  - first:
+      213: 5227284523699813483
+    second: spray_gradient_smooth_153
+  - first:
+      213: 1733897378137272647
+    second: spray_gradient_smooth_154
+  - first:
+      213: -5674122650704574303
+    second: spray_gradient_smooth_155
+  - first:
+      213: -7743216660729344974
+    second: spray_gradient_smooth_156
+  - first:
+      213: -36245731161287586
+    second: spray_gradient_smooth_157
+  - first:
+      213: -6753264386387734572
+    second: spray_gradient_smooth_158
+  - first:
+      213: 3026791606806159858
+    second: spray_gradient_smooth_159
+  - first:
+      213: -1212826128268502623
+    second: spray_gradient_smooth_160
+  - first:
+      213: 261775558998872385
+    second: spray_gradient_smooth_161
+  - first:
+      213: -1762488928370468766
+    second: spray_gradient_smooth_162
+  - first:
+      213: 6463324801157062499
+    second: spray_gradient_smooth_163
+  - first:
+      213: -7274602278201213445
+    second: spray_gradient_smooth_164
+  - first:
+      213: -3204553313391874623
+    second: spray_gradient_smooth_165
+  - first:
+      213: 8307408994532036170
+    second: spray_gradient_smooth_166
+  - first:
+      213: 4460074158799744484
+    second: spray_gradient_smooth_167
+  - first:
+      213: -8583636366532597301
+    second: spray_gradient_smooth_168
+  - first:
+      213: -8197747547105603638
+    second: spray_gradient_smooth_169
+  - first:
+      213: -6227296806568070521
+    second: spray_gradient_smooth_170
+  - first:
+      213: 6121585515771260350
+    second: spray_gradient_smooth_171
+  - first:
+      213: -9096370940325526921
+    second: spray_gradient_smooth_172
+  - first:
+      213: -6659781867309128917
+    second: spray_gradient_smooth_173
+  - first:
+      213: 8379969944313052202
+    second: spray_gradient_smooth_174
+  - first:
+      213: 5148440030044558637
+    second: spray_gradient_smooth_175
+  - first:
+      213: -1283412006631420550
+    second: spray_gradient_smooth_176
+  - first:
+      213: -8062374560230068509
+    second: spray_gradient_smooth_177
+  - first:
+      213: 671719658610443211
+    second: spray_gradient_smooth_178
+  - first:
+      213: 6887125080028471774
+    second: spray_gradient_smooth_179
+  - first:
+      213: -6283222946887277230
+    second: spray_gradient_smooth_180
+  - first:
+      213: -6384111943958877175
+    second: spray_gradient_smooth_181
+  - first:
+      213: -990634048198703769
+    second: spray_gradient_smooth_182
+  - first:
+      213: 6580793345001206739
+    second: spray_gradient_smooth_183
+  - first:
+      213: 8466089076487259962
+    second: spray_gradient_smooth_184
+  - first:
+      213: 2996918048180278024
+    second: spray_gradient_smooth_185
+  - first:
+      213: 6309542653854338325
+    second: spray_gradient_smooth_186
+  - first:
+      213: -2353115153337120717
+    second: spray_gradient_smooth_187
+  - first:
+      213: -4888226378448373856
+    second: spray_gradient_smooth_188
+  - first:
+      213: 1508663943325460118
+    second: spray_gradient_smooth_189
+  - first:
+      213: -4291717896767946544
+    second: spray_gradient_smooth_190
+  - first:
+      213: -3862948019035670045
+    second: spray_gradient_smooth_191
+  - first:
+      213: -4362036810802412721
+    second: spray_gradient_smooth_192
+  - first:
+      213: -7926450741154061688
+    second: spray_gradient_smooth_193
+  - first:
+      213: -9115472436494692464
+    second: spray_gradient_smooth_194
+  - first:
+      213: -6990825306488567387
+    second: spray_gradient_smooth_195
+  - first:
+      213: -2728799269020621547
+    second: spray_gradient_smooth_196
+  - first:
+      213: -8255949274891752067
+    second: spray_gradient_smooth_197
+  - first:
+      213: -1552962304326646799
+    second: spray_gradient_smooth_198
+  - first:
+      213: 4916204249147861839
+    second: spray_gradient_smooth_199
+  - first:
+      213: 2623140088747905756
+    second: spray_gradient_smooth_200
+  - first:
+      213: -8331980292623792469
+    second: spray_gradient_smooth_201
+  - first:
+      213: 8298744272489916216
+    second: spray_gradient_smooth_202
+  - first:
+      213: -3656405902494265406
+    second: spray_gradient_smooth_203
+  - first:
+      213: 469668328533798561
+    second: spray_gradient_smooth_204
+  - first:
+      213: 5283561624642880016
+    second: spray_gradient_smooth_205
+  - first:
+      213: -3156352841143777479
+    second: spray_gradient_smooth_206
+  - first:
+      213: -2760596711370819304
+    second: spray_gradient_smooth_207
+  - first:
+      213: 120031676060245165
+    second: spray_gradient_smooth_208
+  - first:
+      213: 5812074398828760275
+    second: spray_gradient_smooth_209
+  - first:
+      213: 8121919632205221828
+    second: spray_gradient_smooth_210
+  - first:
+      213: -8838022915608497976
+    second: spray_gradient_smooth_211
+  - first:
+      213: 7205335917353563160
+    second: spray_gradient_smooth_212
+  - first:
+      213: 2860835134111426734
+    second: spray_gradient_smooth_213
+  - first:
+      213: -7425184094415544018
+    second: spray_gradient_smooth_214
+  - first:
+      213: -1033292402020540887
+    second: spray_gradient_smooth_215
+  - first:
+      213: -3293736035831168465
+    second: spray_gradient_smooth_216
+  - first:
+      213: -427483158312440611
+    second: spray_gradient_smooth_217
+  - first:
+      213: -9168918315164764889
+    second: spray_gradient_smooth_218
+  - first:
+      213: 3370981572362125098
+    second: spray_gradient_smooth_219
+  - first:
+      213: -5632828315741134959
+    second: spray_gradient_smooth_220
+  - first:
+      213: 9086041727969236312
+    second: spray_gradient_smooth_221
+  - first:
+      213: 5447041262231154434
+    second: spray_gradient_smooth_222
+  - first:
+      213: 8934917897421466608
+    second: spray_gradient_smooth_223
+  - first:
+      213: -7111646061235552181
+    second: spray_gradient_smooth_224
+  - first:
+      213: 682005066725790733
+    second: spray_gradient_smooth_225
+  - first:
+      213: 5597936058347296985
+    second: spray_gradient_smooth_226
+  - first:
+      213: 5045090524359465736
+    second: spray_gradient_smooth_227
+  - first:
+      213: -6347142561632356251
+    second: spray_gradient_smooth_228
+  - first:
+      213: 5842629829795280763
+    second: spray_gradient_smooth_229
+  - first:
+      213: -6160691255047380008
+    second: spray_gradient_smooth_230
+  - first:
+      213: 5741815308505173444
+    second: spray_gradient_smooth_231
+  - first:
+      213: 2085861570301116695
+    second: spray_gradient_smooth_232
+  - first:
+      213: -1808907039855077150
+    second: spray_gradient_smooth_233
+  - first:
+      213: 4236948849596683284
+    second: spray_gradient_smooth_234
+  - first:
+      213: 4062893468659951239
+    second: spray_gradient_smooth_235
+  - first:
+      213: -4342682712647228407
+    second: spray_gradient_smooth_236
+  - first:
+      213: -5211409589484909080
+    second: spray_gradient_smooth_237
+  - first:
+      213: -3977889911347948894
+    second: spray_gradient_smooth_238
+  - first:
+      213: 5310867921661438285
+    second: spray_gradient_smooth_239
+  - first:
+      213: 6683476342992109795
+    second: spray_gradient_smooth_240
+  - first:
+      213: 2786031684458662745
+    second: spray_gradient_smooth_241
+  - first:
+      213: 8770087990646217414
+    second: spray_gradient_smooth_242
+  - first:
+      213: 1420021423356545985
+    second: spray_gradient_smooth_243
+  - first:
+      213: 3434202946168756870
+    second: spray_gradient_smooth_244
+  - first:
+      213: -5033079624317855022
+    second: spray_gradient_smooth_245
+  - first:
+      213: 6190075379664692135
+    second: spray_gradient_smooth_246
+  - first:
+      213: -8360606066182582825
+    second: spray_gradient_smooth_247
+  - first:
+      213: 970184566409675526
+    second: spray_gradient_smooth_248
+  - first:
+      213: 5244733363911165914
+    second: spray_gradient_smooth_249
+  - first:
+      213: 2594991421805283491
+    second: spray_gradient_smooth_250
+  - first:
+      213: 3663452161521721522
+    second: spray_gradient_smooth_251
+  - first:
+      213: 3659479969725296598
+    second: spray_gradient_smooth_252
+  - first:
+      213: -217778104439348274
+    second: spray_gradient_smooth_253
+  - first:
+      213: -6341695295573162930
+    second: spray_gradient_smooth_254
+  - first:
+      213: 582589303270305841
+    second: spray_gradient_smooth_255
+  - first:
+      213: -3035257837112312215
+    second: spray_gradient_smooth_256
+  - first:
+      213: 1968333529244782117
+    second: spray_gradient_smooth_257
+  - first:
+      213: 4822698971728551421
+    second: spray_gradient_smooth_258
+  - first:
+      213: -6348244696280679990
+    second: spray_gradient_smooth_259
+  - first:
+      213: -8585962514890802361
+    second: spray_gradient_smooth_260
+  - first:
+      213: -2722029061744730445
+    second: spray_gradient_smooth_261
+  - first:
+      213: -8472862724549331922
+    second: spray_gradient_smooth_262
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spray_gradient_smooth_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 512
+        height: 492
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64005e0c272019d0800000000000000
+      internalID: -2805699497679649681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 206
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09b72fde7cb034a0800000000000000
+      internalID: -6615580599511434993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_2
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 217
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d99b0a5458d5ba0800000000000000
+      internalID: -6098571786294026918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_3
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 216
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49db5f9377cdba250800000000000000
+      internalID: 5957097336759238036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_4
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 206
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dd62d9ddb53e930800000000000000
+      internalID: 4171278687257681196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 218
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3aa71305171b6f0800000000000000
+      internalID: -670630280260050010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_6
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 200
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5e9d64995af04c0800000000000000
+      internalID: -4319051439887751763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_7
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 212
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a81bc886d66ad540800000000000000
+      internalID: 5033448605143996583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 214
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4d738a1248031b0800000000000000
+      internalID: -5678893850023176995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_9
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 213
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9db0c9c896bc0b0800000000000000
+      internalID: -5707352050127611412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 210
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8eade310b8e5460800000000000000
+      internalID: 7232370889069357244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_11
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 210
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd650111c3aea6e70800000000000000
+      internalID: 9109350740015470299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_12
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 217
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb69bb8a42650040800000000000000
+      internalID: 4613201465622227937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_13
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 215
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4218bde07869fc430800000000000000
+      internalID: 3805425716965376292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_14
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 210
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d613b46cf06c69b10800000000000000
+      internalID: 1987994056584278381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_15
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 213
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70697f3ae50c138b0800000000000000
+      internalID: -5174142984161618425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_16
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 213
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4494aa6d63429ac0800000000000000
+      internalID: -3849940594228685749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_17
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 208
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd33920b6c3fc47c0800000000000000
+      internalID: -4085622727247318049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 203
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd867494d360afa0800000000000000
+      internalID: -5791519356123443758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 215
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb314c3ead61e850800000000000000
+      internalID: 6404520740200201143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_20
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 203
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9e4fd4ff691eb60800000000000000
+      internalID: 7773660455086909924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_21
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 213
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8adc59d566388c20800000000000000
+      internalID: 3208874545567816332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_22
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 212
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1260c98cc889abd0800000000000000
+      internalID: -2618411296273440229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_23
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 211
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaff62af71f6c3c50800000000000000
+      internalID: 6646309298863800234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_24
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 208
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecfe240e4651a150800000000000000
+      internalID: 5882077481400204515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_25
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 211
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb74b288235c7800800000000000000
+      internalID: 611455082872208315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_26
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 206
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b2ef3c3df858ca0800000000000000
+      internalID: -6015243587594343531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_27
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 207
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6910a32b76cb90d20800000000000000
+      internalID: 3245332160054952342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_28
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 193
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8c01d8e2882eb70800000000000000
+      internalID: 8926847144918305010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_29
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 209
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59280d762490b8c60800000000000000
+      internalID: 7821355358673207957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_30
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 215
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4fb0703107f2080800000000000000
+      internalID: -9210019485924461342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_31
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 213
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1704135f978edc730800000000000000
+      internalID: 4021125652814053489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_32
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 213
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6e87271d2e72e50800000000000000
+      internalID: 6784640752853509864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_33
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 192
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3498f5fe24ddaf350800000000000000
+      internalID: 6051392328879278403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_34
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 218
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f5d7da351f87880800000000000000
+      internalID: -8612868945650819247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_35
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 209
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6e8b94fe8db7c90800000000000000
+      internalID: -7170899459411745063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_36
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 201
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0333eeeb6c8f30ef0800000000000000
+      internalID: -142997230655229136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_37
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 214
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6189eb17037994ae0800000000000000
+      internalID: -1564553161211996138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_38
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 199
+        width: 59
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65d0961194c11f90800000000000000
+      internalID: -6984585419647036050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_39
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 211
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7b5dda0554c7500800000000000000
+      internalID: 395267080117925864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_40
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 210
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0366b0e51c6e71c30800000000000000
+      internalID: 4330183284920903216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_41
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 208
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b6ba4b439dcbae0800000000000000
+      internalID: -1532110952820151461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_42
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 211
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2631e5739f7e28e0800000000000000
+      internalID: -1716294136666966483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_43
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 213
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5aae8834f744c20800000000000000
+      internalID: 3189814364121769464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_44
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 205
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59c6460437fa55c0800000000000000
+      internalID: -4225793497518126753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_45
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 211
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a945aa488d55bd350800000000000000
+      internalID: 6042517713474704538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_46
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 213
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24daa3f67bd411370800000000000000
+      internalID: 8291493839206264130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_47
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 215
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f471de7c9eb3ef0800000000000000
+      internalID: -127251119564435649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_48
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 217
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a5d58fbe55261f0800000000000000
+      internalID: -1053184890878731734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_49
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 210
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edde569facd2f6a10800000000000000
+      internalID: 1904791517191859678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_50
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 210
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1ac9869c91f10d0800000000000000
+      internalID: -3450010436708294209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_51
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 214
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12db8d17f742fdfb0800000000000000
+      internalID: -4620934562869363423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_52
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 209
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a90a2dd67965c70800000000000000
+      internalID: 8959515006641150549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_53
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 205
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61034566cfc815be0800000000000000
+      internalID: -1490254986006482922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_54
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 210
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feda7741bacfd5d90800000000000000
+      internalID: -7107246825207779857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 206
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1976d32543befee20800000000000000
+      internalID: 3382180455129114513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_56
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 193
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f3516fe68b2a5a0800000000000000
+      internalID: -6511439324509814959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_57
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 206
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bba693664ff6610800000000000000
+      internalID: 1616779511136434998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_58
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 198
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e542430d3dc2fc0800000000000000
+      internalID: -3518204317701743097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_59
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 188
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6045f8f809f8e3630800000000000000
+      internalID: 3908719377650766854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_60
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 207
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6434f8d92d211c50800000000000000
+      internalID: 6634133383850243179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_61
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 206
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d5ffae08c8d58470800000000000000
+      internalID: 8396355434053629393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_62
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 211
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff41e040b565c340800000000000000
+      internalID: 4883421178630328309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_63
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 205
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8cfee93d23310e0800000000000000
+      internalID: -2300439100170188564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_64
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 206
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032d7b4580e974900800000000000000
+      internalID: 668676828306068016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_65
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 198
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7957949e814dc47e0800000000000000
+      internalID: -1779814549259979369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_66
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 201
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30cf5f38d9a24c70800000000000000
+      internalID: 8953905755407237179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_67
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 207
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f1b93788e02f310800000000000000
+      internalID: 1437227210302496555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_68
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 199
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6dc16749f841540800000000000000
+      internalID: 4977761355950774007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_69
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 209
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e4230bbeb5bc5a0800000000000000
+      internalID: -6500000569347649967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_70
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 205
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751433128c0c4b090800000000000000
+      internalID: -8019573070657011369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_71
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 208
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b47677c1811ba00800000000000000
+      internalID: 770423521798474648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_72
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 198
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb9a5f2684037150800000000000000
+      internalID: 5869039713760484346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_73
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 206
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50266dc2d38006910800000000000000
+      internalID: 1828470507550695941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_74
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 198
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c6ee57f10740250800000000000000
+      internalID: 5909971891441790098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_75
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 200
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc9fc2feffcea1a0800000000000000
+      internalID: -6796266093753164608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_76
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 199
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d99f96ee94c5fa0800000000000000
+      internalID: -5810688130885771972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_77
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 208
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a417b4e2c4cb2a0800000000000000
+      internalID: -6720412782225700348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_78
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 206
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfcc133944cda910800000000000000
+      internalID: 1850350840588324819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_79
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 192
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3fe40d05c276d050800000000000000
+      internalID: 5824969358702866234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_80
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 206
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09318581f9a3e540800000000000000
+      internalID: 5036055663122397453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_81
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 191
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013f06a70c03df2a0800000000000000
+      internalID: -6702147067212401904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_82
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 205
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50aade949ac63b700800000000000000
+      internalID: 554906653442288133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_83
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 195
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0694b7f1b15ef660800000000000000
+      internalID: 7421459060760024590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_84
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 205
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa211996d1487670800000000000000
+      internalID: 8536645483627621109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_85
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 208
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd03d8fda02036b0800000000000000
+      internalID: -5318715228348543561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_86
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 202
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725b486e442e3ac50800000000000000
+      internalID: 6675427858246317351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_87
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41461aa66f67a5c50800000000000000
+      internalID: 6654762200116323348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_88
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 195
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6863a37bb9cd17c70800000000000000
+      internalID: 8967190894423455366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_89
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 183
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8fdcacdce8e3c10800000000000000
+      internalID: 2035221096139978976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_90
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 198
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48472feac571c3b70800000000000000
+      internalID: 8879998252107330692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_91
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 193
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd712fcb406c4dc0800000000000000
+      internalID: -3653439318990422576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_92
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 203
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02384f2de20ec7600800000000000000
+      internalID: 467494953052046112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_93
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 194
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7a4e294dbbf4870800000000000000
+      internalID: 8669354329383413674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_94
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 196
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a04899b5bcc5bb0800000000000000
+      internalID: -4945854696481617310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_95
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 193
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e140e9239bac46d0800000000000000
+      internalID: -3004838202811858458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_96
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 187
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbfa6164dea94940800000000000000
+      internalID: 5280944265259318226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_97
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 199
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5344e48d1832e40800000000000000
+      internalID: 5630486725169264062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_98
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 200
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a649c5fb362e5be0800000000000000
+      internalID: -1486708788017150303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_99
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 197
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b2ec459b29dd910800000000000000
+      internalID: 1863807145490656104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_100
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 201
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c1c61be13fb2980800000000000000
+      internalID: -8562482953363645316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_101
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 197
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc163d6ad4d02ff0800000000000000
+      internalID: -62816360182965052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_102
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 199
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdbd962f1f962a30800000000000000
+      internalID: 4190211459455499775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_103
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 200
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bb2c16e8b266420800000000000000
+      internalID: 2622831723515394833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_104
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 195
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f214290e9e55df60800000000000000
+      internalID: 8058451141100573428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_105
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 186
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a57157f124fc1be0800000000000000
+      internalID: -1505059748728179295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_106
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 197
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f5a47a82d34d370800000000000000
+      internalID: 8346363254239027057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_107
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 191
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8915e58978fbedfb0800000000000000
+      internalID: -4621045578537741928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_108
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 198
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274c99df5c4740f10800000000000000
+      internalID: 2235039708794700914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_109
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 192
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2ae41c9eb1d3c00800000000000000
+      internalID: 881891792818971354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_110
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 201
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec92108cf36af3b0800000000000000
+      internalID: -5477956060611175189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_111
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 188
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f05ec89e2e2cc10800000000000000
+      internalID: 2072468271262928743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_112
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 197
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c710822165c1c2720800000000000000
+      internalID: 2822662222451835260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_113
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 187
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1940fefbab256700800000000000000
+      internalID: 532880148629834012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_114
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 199
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd89b878720c3130800000000000000
+      internalID: 3547713322905865667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_115
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 192
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775a2dbe254e43640800000000000000
+      internalID: 5058919326238811511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_116
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 193
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c230ac43895db80800000000000000
+      internalID: -8370616979903271836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_117
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 163
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57ad25c042cae780800000000000000
+      internalID: -8652890150597187746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_118
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 194
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c56b58f226d60c0800000000000000
+      internalID: -4580897289719620608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_119
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 200
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab463834a5c89c50800000000000000
+      internalID: 6672300157057780653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_120
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 185
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc66c44828f740900800000000000000
+      internalID: 649784444790269647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_121
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 193
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5338449465c533470800000000000000
+      internalID: 8373137657878053685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_122
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 192
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aae71284829e110800000000000000
+      internalID: 1290607058483063389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_123
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 195
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7116cd975fc37d7c0800000000000000
+      internalID: -4046698715159961321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_124
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 195
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae11cfa6b95214d0800000000000000
+      internalID: -3165368946920448349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_125
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 199
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72ff6b510565f580800000000000000
+      internalID: -8794011640867589510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_126
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 194
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8454d1dc2b112820800000000000000
+      internalID: 2891622315061433485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_127
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 197
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3fe9c33b8543250800000000000000
+      internalID: 5923456936738485217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_128
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 188
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd23c8eee51129850800000000000000
+      internalID: 6382182721364177628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_129
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 191
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ad727b62399c8b0800000000000000
+      internalID: -5131408505921086858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_130
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 186
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e130c0212b3860600800000000000000
+      internalID: 434179214918026014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_131
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 165
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d7d380a51187f40800000000000000
+      internalID: 5726346004584561984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_132
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 188
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d0b44bdbca34870800000000000000
+      internalID: 8665960038764580210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_133
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 187
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6491e18f9c6a9e0800000000000000
+      internalID: -1610377749244328211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_134
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 190
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2de26692a61d9d0800000000000000
+      internalID: -2751301171306114366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_135
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 167
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5dfc66863868690800000000000000
+      internalID: -7600242836716399132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_136
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 195
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5816e35adc2fc00800000000000000
+      internalID: 933034182418990524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_137
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 191
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f92c9e65f8c363f0800000000000000
+      internalID: -908661743350437389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_138
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 194
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04a4843b2e6af240800000000000000
+      internalID: 4826291082524664845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_139
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 188
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad1e7d78437cbbf0800000000000000
+      internalID: -307243919387779665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_140
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 183
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1fd648cdc4f84a0800000000000000
+      internalID: -6588963219821432324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_141
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 190
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c24eff47ca75df0800000000000000
+      internalID: -191494840630629269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_142
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 193
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360e3fe1dfdb638e0800000000000000
+      internalID: -1713973713324220317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_143
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 184
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4b34f12f81321a0800000000000000
+      internalID: -6835592381232597768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_144
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 193
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6be24959b9464a0800000000000000
+      internalID: -6600980087079782719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_145
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 189
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df79f4fc95168cdc0800000000000000
+      internalID: -3618535262234109955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_146
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 191
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29c18eff0643b4b0800000000000000
+      internalID: -5425916091542943444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_147
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 180
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd15a9884e88fd3f0800000000000000
+      internalID: -873829287560850981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_148
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 186
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b0181f1849c5410800000000000000
+      internalID: 1467210864439397192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_149
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 188
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e613e6d24884820800000000000000
+      internalID: 2902715290497412757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_150
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 182
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550e621fd37410270800000000000000
+      internalID: 8214925526664929365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_151
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 179
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ba5d6cce068e210800000000000000
+      internalID: 1362445457344015137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_152
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 177
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeede4ddd315e3210800000000000000
+      internalID: 1314577467386552046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_153
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 184
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c3607349b0b8840800000000000000
+      internalID: 5227284523699813483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_154
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 177
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7417ad49a7a001810800000000000000
+      internalID: 1733897378137272647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_155
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 179
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a881c013877141b0800000000000000
+      internalID: -5674122650704574303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_156
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 172
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c475ee8719a8490800000000000000
+      internalID: -7743216660729344974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_157
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 177
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54d18513ba3f7ff0800000000000000
+      internalID: -36245731161287586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_158
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 186
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df001722d59742a0800000000000000
+      internalID: -6753264386387734572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_159
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 165
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1a0d40ee2510a20800000000000000
+      internalID: 3026791606806159858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_160
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 176
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a95e3aef0d2b2fe0800000000000000
+      internalID: -1212826128268502623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_161
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 177
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141d105eb7302a300800000000000000
+      internalID: 261775558998872385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_162
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 181
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2685bef58a16a87e0800000000000000
+      internalID: -1762488928370468766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_163
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 178
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f50f899a752b950800000000000000
+      internalID: 6463324801157062499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_164
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 186
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdb19d35cb6b0b90800000000000000
+      internalID: -7274602278201213445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_165
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 175
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cde97b6db32783d0800000000000000
+      internalID: -3204553313391874623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_166
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 176
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e87fa4778d94370800000000000000
+      internalID: 8307408994532036170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_167
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 188
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed682321dd55ed30800000000000000
+      internalID: 4460074158799744484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_168
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 174
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc923b3e33cc0e880800000000000000
+      internalID: -8583636366532597301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_169
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 184
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfc0781a00cb3e80800000000000000
+      internalID: -8197747547105603638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_170
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 178
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782f59d4c823499a0800000000000000
+      internalID: -6227296806568070521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_171
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 184
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebde8b1d79d34f450800000000000000
+      internalID: 6121585515771260350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_172
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 182
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77206bc03d233c180800000000000000
+      internalID: -9096370940325526921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_173
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23a37d3da3b393a0800000000000000
+      internalID: -6659781867309128917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_174
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 150
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cba3fe342ab4470800000000000000
+      internalID: 8379969944313052202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_175
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 179
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2515320eeee27740800000000000000
+      internalID: 5148440030044558637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_176
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 186
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d434c6497603ee0800000000000000
+      internalID: -1283412006631420550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_177
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 187
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee2753cd01bc1090800000000000000
+      internalID: -8062374560230068509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_178
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 176
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc34f18787d625900800000000000000
+      internalID: 671719658610443211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_179
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 167
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1e7ce45cbf39f50800000000000000
+      internalID: 6887125080028471774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_180
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 181
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255633e05028dc8a0800000000000000
+      internalID: -6283222946887277230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_181
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 173
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ca00ee2041767a0800000000000000
+      internalID: -6384111943958877175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_182
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 166
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76585bee49f8042f0800000000000000
+      internalID: -990634048198703769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_183
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 176
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d33d054eaca35b50800000000000000
+      internalID: 6580793345001206739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_184
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 165
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3786d8e8279d7570800000000000000
+      internalID: 8466089076487259962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_185
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 164
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8031eb22611379920800000000000000
+      internalID: 2996918048180278024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_186
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 159
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dc9224d9fff8750800000000000000
+      internalID: 6309542653854338325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_187
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 178
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33880c14c3e085fd0800000000000000
+      internalID: -2353115153337120717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_188
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 173
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7f3eaf108892cb0800000000000000
+      internalID: -4888226378448373856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_189
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 168
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696aa5bfcd9dfe410800000000000000
+      internalID: 1508663943325460118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_190
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 180
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0c5f6bf41c074c0800000000000000
+      internalID: -4291717896767946544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_191
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 144
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e974935e3d046ac0800000000000000
+      internalID: -3862948019035670045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_192
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 153
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43c1f2b1aee673c0800000000000000
+      internalID: -4362036810802412721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_193
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 178
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88261eb0c079ff190800000000000000
+      internalID: -7926450741154061688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_194
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 175
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f8ed66d165f7180800000000000000
+      internalID: -9115472436494692464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_195
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 170
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a900f73c699bfe90800000000000000
+      internalID: -6990825306488567387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_196
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5152eaac58b512ad0800000000000000
+      internalID: -2728799269020621547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_197
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 176
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dee6a50e9fc6d80800000000000000
+      internalID: -8255949274891752067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_198
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 175
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3c90d1305c27ae0800000000000000
+      internalID: -1552962304326646799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_199
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 170
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b69b9a7bdd93440800000000000000
+      internalID: 4916204249147861839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_200
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 170
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2d7e14304476420800000000000000
+      internalID: 2623140088747905756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_201
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 161
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68a9e811cde5c80800000000000000
+      internalID: -8331980292623792469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_202
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 157
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837a19b72ff0b2370800000000000000
+      internalID: 8298744272489916216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_203
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 160
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf00334436d14dc0800000000000000
+      internalID: -3656405902494265406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_204
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 142
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae228c3bd8948600800000000000000
+      internalID: 469668328533798561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_205
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 155
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01289b9dd4bf25940800000000000000
+      internalID: 5283561624642880016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_206
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 151
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93784d560d16234d0800000000000000
+      internalID: -3156352841143777479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_207
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 163
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81971a2dae360b9d0800000000000000
+      internalID: -2760596711370819304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_208
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 163
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac9d556c207aa100800000000000000
+      internalID: 120031676060245165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_209
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 156
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc845e3fd2a8a050800000000000000
+      internalID: 5812074398828760275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_210
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 122
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf0ddbafdad6b070800000000000000
+      internalID: 8121919632205221828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_211
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 164
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0b46eebf8095580800000000000000
+      internalID: -8838022915608497976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_212
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 166
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 814f83167de7ef360800000000000000
+      internalID: 7205335917353563160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_213
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 156
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea82ba9a56ab3b720800000000000000
+      internalID: 2860835134111426734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_214
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 165
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e212b7c086274f890800000000000000
+      internalID: -7425184094415544018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_215
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 142
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e9474f80209a1f0800000000000000
+      internalID: -1033292402020540887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_216
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 146
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f224160c68c4a42d0800000000000000
+      internalID: -3293736035831168465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_217
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 137
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc23591556411af0800000000000000
+      internalID: -427483158312440611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_218
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 157
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725f7021f5571c080800000000000000
+      internalID: -9168918315164764889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_219
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 155
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f380d31e128ce20800000000000000
+      internalID: 3370981572362125098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_220
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 164
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fdc77ad7c24d1b0800000000000000
+      internalID: -5632828315741134959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_221
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 164
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8559bf9cfca181e70800000000000000
+      internalID: 9086041727969236312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_222
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 150
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fee281b27c79b40800000000000000
+      internalID: 5447041262231154434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_223
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 155
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb261d0d743ffb70800000000000000
+      internalID: 8934917897421466608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_224
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 163
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40cfbf169b5e4d90800000000000000
+      internalID: -7111646061235552181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_225
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 151
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d041539aef7f67900800000000000000
+      internalID: 682005066725790733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_226
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 165
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d814299f2ddfad40800000000000000
+      internalID: 5597936058347296985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_227
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 170
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b92241a13c30640800000000000000
+      internalID: 5045090524359465736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_228
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 166
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568f323087b6ae7a0800000000000000
+      internalID: -6347142561632356251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_229
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 152
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b777c07efd0351150800000000000000
+      internalID: 5842629829795280763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_230
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 170
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3ab0cb1f3d08aa0800000000000000
+      internalID: -6160691255047380008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_231
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 156
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdc9550a960faf40800000000000000
+      internalID: 5741815308505173444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_232
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 154
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711cf6cfb0872fc10800000000000000
+      internalID: 2085861570301116695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_233
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 157
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e81cb991a875e6e0800000000000000
+      internalID: -1808907039855077150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_234
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 149
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414d5b7c78aacca30800000000000000
+      internalID: 4236948849596683284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_235
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 143
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7862bb7651c426830800000000000000
+      internalID: 4062893468659951239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_236
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 153
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904ae64d411bbb3c0800000000000000
+      internalID: -4342682712647228407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_237
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 148
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed00bfe69a5da7b0800000000000000
+      internalID: -5211409589484909080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_238
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 168
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2de7e8332bbc8c0800000000000000
+      internalID: -3977889911347948894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_239
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 158
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49a5af8c3ef3b940800000000000000
+      internalID: 5310867921661438285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_240
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 168
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e085c8c25a70cc50800000000000000
+      internalID: 6683476342992109795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_241
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 163
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b44255e09f9a620800000000000000
+      internalID: 2786031684458662745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_242
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 139
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca1363cf8c95b970800000000000000
+      internalID: 8770087990646217414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_243
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 140
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb8c9006fde4b310800000000000000
+      internalID: 1420021423356545985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_244
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 144
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a1df4626db8af20800000000000000
+      internalID: 3434202946168756870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_245
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 141
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da17428fb8e62ab0800000000000000
+      internalID: -5033079624317855022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_246
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 139
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a32ec9e2c097e550800000000000000
+      internalID: 6190075379664692135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_247
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 139
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd0636441929fb80800000000000000
+      internalID: -8360606066182582825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_248
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 140
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6034a6f09b9c67d00800000000000000
+      internalID: 970184566409675526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_249
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 130
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad78099e43909c840800000000000000
+      internalID: 5244733363911165914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_250
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 131
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8c3e303f2430420800000000000000
+      internalID: 2594991421805283491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_251
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 132
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0a323c45237d230800000000000000
+      internalID: 3663452161521721522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_252
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 133
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df222ac4a519c230800000000000000
+      internalID: 3659479969725296598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_253
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 136
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3e805c7fb4afcf0800000000000000
+      internalID: -217778104439348274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_254
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 130
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4488997ab5cdf7a0800000000000000
+      internalID: -6341695295573162930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_255
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 134
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1307e5772e5c51800800000000000000
+      internalID: 582589303270305841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_256
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 120
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e3331241990e5d0800000000000000
+      internalID: -3035257837112312215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_257
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 128
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e402a8aece05b10800000000000000
+      internalID: 1968333529244782117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_258
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 127
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd958cb92bade240800000000000000
+      internalID: 4822698971728551421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_259
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 123
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9beea451186e7a0800000000000000
+      internalID: -6348244696280679990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_260
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 116
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b3d15459888d880800000000000000
+      internalID: -8585962514890802361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_261
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 119
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be5a628df8693ad0800000000000000
+      internalID: -2722029061744730445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spray_gradient_smooth_262
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 90
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24b6904e385a6a80800000000000000
+      internalID: -8472862724549331922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spray_gradient_smooth_0: -2805699497679649681
+      spray_gradient_smooth_1: -6615580599511434993
+      spray_gradient_smooth_10: 7232370889069357244
+      spray_gradient_smooth_100: -8562482953363645316
+      spray_gradient_smooth_101: -62816360182965052
+      spray_gradient_smooth_102: 4190211459455499775
+      spray_gradient_smooth_103: 2622831723515394833
+      spray_gradient_smooth_104: 8058451141100573428
+      spray_gradient_smooth_105: -1505059748728179295
+      spray_gradient_smooth_106: 8346363254239027057
+      spray_gradient_smooth_107: -4621045578537741928
+      spray_gradient_smooth_108: 2235039708794700914
+      spray_gradient_smooth_109: 881891792818971354
+      spray_gradient_smooth_11: 9109350740015470299
+      spray_gradient_smooth_110: -5477956060611175189
+      spray_gradient_smooth_111: 2072468271262928743
+      spray_gradient_smooth_112: 2822662222451835260
+      spray_gradient_smooth_113: 532880148629834012
+      spray_gradient_smooth_114: 3547713322905865667
+      spray_gradient_smooth_115: 5058919326238811511
+      spray_gradient_smooth_116: -8370616979903271836
+      spray_gradient_smooth_117: -8652890150597187746
+      spray_gradient_smooth_118: -4580897289719620608
+      spray_gradient_smooth_119: 6672300157057780653
+      spray_gradient_smooth_12: 4613201465622227937
+      spray_gradient_smooth_120: 649784444790269647
+      spray_gradient_smooth_121: 8373137657878053685
+      spray_gradient_smooth_122: 1290607058483063389
+      spray_gradient_smooth_123: -4046698715159961321
+      spray_gradient_smooth_124: -3165368946920448349
+      spray_gradient_smooth_125: -8794011640867589510
+      spray_gradient_smooth_126: 2891622315061433485
+      spray_gradient_smooth_127: 5923456936738485217
+      spray_gradient_smooth_128: 6382182721364177628
+      spray_gradient_smooth_129: -5131408505921086858
+      spray_gradient_smooth_13: 3805425716965376292
+      spray_gradient_smooth_130: 434179214918026014
+      spray_gradient_smooth_131: 5726346004584561984
+      spray_gradient_smooth_132: 8665960038764580210
+      spray_gradient_smooth_133: -1610377749244328211
+      spray_gradient_smooth_134: -2751301171306114366
+      spray_gradient_smooth_135: -7600242836716399132
+      spray_gradient_smooth_136: 933034182418990524
+      spray_gradient_smooth_137: -908661743350437389
+      spray_gradient_smooth_138: 4826291082524664845
+      spray_gradient_smooth_139: -307243919387779665
+      spray_gradient_smooth_14: 1987994056584278381
+      spray_gradient_smooth_140: -6588963219821432324
+      spray_gradient_smooth_141: -191494840630629269
+      spray_gradient_smooth_142: -1713973713324220317
+      spray_gradient_smooth_143: -6835592381232597768
+      spray_gradient_smooth_144: -6600980087079782719
+      spray_gradient_smooth_145: -3618535262234109955
+      spray_gradient_smooth_146: -5425916091542943444
+      spray_gradient_smooth_147: -873829287560850981
+      spray_gradient_smooth_148: 1467210864439397192
+      spray_gradient_smooth_149: 2902715290497412757
+      spray_gradient_smooth_15: -5174142984161618425
+      spray_gradient_smooth_150: 8214925526664929365
+      spray_gradient_smooth_151: 1362445457344015137
+      spray_gradient_smooth_152: 1314577467386552046
+      spray_gradient_smooth_153: 5227284523699813483
+      spray_gradient_smooth_154: 1733897378137272647
+      spray_gradient_smooth_155: -5674122650704574303
+      spray_gradient_smooth_156: -7743216660729344974
+      spray_gradient_smooth_157: -36245731161287586
+      spray_gradient_smooth_158: -6753264386387734572
+      spray_gradient_smooth_159: 3026791606806159858
+      spray_gradient_smooth_16: -3849940594228685749
+      spray_gradient_smooth_160: -1212826128268502623
+      spray_gradient_smooth_161: 261775558998872385
+      spray_gradient_smooth_162: -1762488928370468766
+      spray_gradient_smooth_163: 6463324801157062499
+      spray_gradient_smooth_164: -7274602278201213445
+      spray_gradient_smooth_165: -3204553313391874623
+      spray_gradient_smooth_166: 8307408994532036170
+      spray_gradient_smooth_167: 4460074158799744484
+      spray_gradient_smooth_168: -8583636366532597301
+      spray_gradient_smooth_169: -8197747547105603638
+      spray_gradient_smooth_17: -4085622727247318049
+      spray_gradient_smooth_170: -6227296806568070521
+      spray_gradient_smooth_171: 6121585515771260350
+      spray_gradient_smooth_172: -9096370940325526921
+      spray_gradient_smooth_173: -6659781867309128917
+      spray_gradient_smooth_174: 8379969944313052202
+      spray_gradient_smooth_175: 5148440030044558637
+      spray_gradient_smooth_176: -1283412006631420550
+      spray_gradient_smooth_177: -8062374560230068509
+      spray_gradient_smooth_178: 671719658610443211
+      spray_gradient_smooth_179: 6887125080028471774
+      spray_gradient_smooth_18: -5791519356123443758
+      spray_gradient_smooth_180: -6283222946887277230
+      spray_gradient_smooth_181: -6384111943958877175
+      spray_gradient_smooth_182: -990634048198703769
+      spray_gradient_smooth_183: 6580793345001206739
+      spray_gradient_smooth_184: 8466089076487259962
+      spray_gradient_smooth_185: 2996918048180278024
+      spray_gradient_smooth_186: 6309542653854338325
+      spray_gradient_smooth_187: -2353115153337120717
+      spray_gradient_smooth_188: -4888226378448373856
+      spray_gradient_smooth_189: 1508663943325460118
+      spray_gradient_smooth_19: 6404520740200201143
+      spray_gradient_smooth_190: -4291717896767946544
+      spray_gradient_smooth_191: -3862948019035670045
+      spray_gradient_smooth_192: -4362036810802412721
+      spray_gradient_smooth_193: -7926450741154061688
+      spray_gradient_smooth_194: -9115472436494692464
+      spray_gradient_smooth_195: -6990825306488567387
+      spray_gradient_smooth_196: -2728799269020621547
+      spray_gradient_smooth_197: -8255949274891752067
+      spray_gradient_smooth_198: -1552962304326646799
+      spray_gradient_smooth_199: 4916204249147861839
+      spray_gradient_smooth_2: -6098571786294026918
+      spray_gradient_smooth_20: 7773660455086909924
+      spray_gradient_smooth_200: 2623140088747905756
+      spray_gradient_smooth_201: -8331980292623792469
+      spray_gradient_smooth_202: 8298744272489916216
+      spray_gradient_smooth_203: -3656405902494265406
+      spray_gradient_smooth_204: 469668328533798561
+      spray_gradient_smooth_205: 5283561624642880016
+      spray_gradient_smooth_206: -3156352841143777479
+      spray_gradient_smooth_207: -2760596711370819304
+      spray_gradient_smooth_208: 120031676060245165
+      spray_gradient_smooth_209: 5812074398828760275
+      spray_gradient_smooth_21: 3208874545567816332
+      spray_gradient_smooth_210: 8121919632205221828
+      spray_gradient_smooth_211: -8838022915608497976
+      spray_gradient_smooth_212: 7205335917353563160
+      spray_gradient_smooth_213: 2860835134111426734
+      spray_gradient_smooth_214: -7425184094415544018
+      spray_gradient_smooth_215: -1033292402020540887
+      spray_gradient_smooth_216: -3293736035831168465
+      spray_gradient_smooth_217: -427483158312440611
+      spray_gradient_smooth_218: -9168918315164764889
+      spray_gradient_smooth_219: 3370981572362125098
+      spray_gradient_smooth_22: -2618411296273440229
+      spray_gradient_smooth_220: -5632828315741134959
+      spray_gradient_smooth_221: 9086041727969236312
+      spray_gradient_smooth_222: 5447041262231154434
+      spray_gradient_smooth_223: 8934917897421466608
+      spray_gradient_smooth_224: -7111646061235552181
+      spray_gradient_smooth_225: 682005066725790733
+      spray_gradient_smooth_226: 5597936058347296985
+      spray_gradient_smooth_227: 5045090524359465736
+      spray_gradient_smooth_228: -6347142561632356251
+      spray_gradient_smooth_229: 5842629829795280763
+      spray_gradient_smooth_23: 6646309298863800234
+      spray_gradient_smooth_230: -6160691255047380008
+      spray_gradient_smooth_231: 5741815308505173444
+      spray_gradient_smooth_232: 2085861570301116695
+      spray_gradient_smooth_233: -1808907039855077150
+      spray_gradient_smooth_234: 4236948849596683284
+      spray_gradient_smooth_235: 4062893468659951239
+      spray_gradient_smooth_236: -4342682712647228407
+      spray_gradient_smooth_237: -5211409589484909080
+      spray_gradient_smooth_238: -3977889911347948894
+      spray_gradient_smooth_239: 5310867921661438285
+      spray_gradient_smooth_24: 5882077481400204515
+      spray_gradient_smooth_240: 6683476342992109795
+      spray_gradient_smooth_241: 2786031684458662745
+      spray_gradient_smooth_242: 8770087990646217414
+      spray_gradient_smooth_243: 1420021423356545985
+      spray_gradient_smooth_244: 3434202946168756870
+      spray_gradient_smooth_245: -5033079624317855022
+      spray_gradient_smooth_246: 6190075379664692135
+      spray_gradient_smooth_247: -8360606066182582825
+      spray_gradient_smooth_248: 970184566409675526
+      spray_gradient_smooth_249: 5244733363911165914
+      spray_gradient_smooth_25: 611455082872208315
+      spray_gradient_smooth_250: 2594991421805283491
+      spray_gradient_smooth_251: 3663452161521721522
+      spray_gradient_smooth_252: 3659479969725296598
+      spray_gradient_smooth_253: -217778104439348274
+      spray_gradient_smooth_254: -6341695295573162930
+      spray_gradient_smooth_255: 582589303270305841
+      spray_gradient_smooth_256: -3035257837112312215
+      spray_gradient_smooth_257: 1968333529244782117
+      spray_gradient_smooth_258: 4822698971728551421
+      spray_gradient_smooth_259: -6348244696280679990
+      spray_gradient_smooth_26: -6015243587594343531
+      spray_gradient_smooth_260: -8585962514890802361
+      spray_gradient_smooth_261: -2722029061744730445
+      spray_gradient_smooth_262: -8472862724549331922
+      spray_gradient_smooth_27: 3245332160054952342
+      spray_gradient_smooth_28: 8926847144918305010
+      spray_gradient_smooth_29: 7821355358673207957
+      spray_gradient_smooth_3: 5957097336759238036
+      spray_gradient_smooth_30: -9210019485924461342
+      spray_gradient_smooth_31: 4021125652814053489
+      spray_gradient_smooth_32: 6784640752853509864
+      spray_gradient_smooth_33: 6051392328879278403
+      spray_gradient_smooth_34: -8612868945650819247
+      spray_gradient_smooth_35: -7170899459411745063
+      spray_gradient_smooth_36: -142997230655229136
+      spray_gradient_smooth_37: -1564553161211996138
+      spray_gradient_smooth_38: -6984585419647036050
+      spray_gradient_smooth_39: 395267080117925864
+      spray_gradient_smooth_4: 4171278687257681196
+      spray_gradient_smooth_40: 4330183284920903216
+      spray_gradient_smooth_41: -1532110952820151461
+      spray_gradient_smooth_42: -1716294136666966483
+      spray_gradient_smooth_43: 3189814364121769464
+      spray_gradient_smooth_44: -4225793497518126753
+      spray_gradient_smooth_45: 6042517713474704538
+      spray_gradient_smooth_46: 8291493839206264130
+      spray_gradient_smooth_47: -127251119564435649
+      spray_gradient_smooth_48: -1053184890878731734
+      spray_gradient_smooth_49: 1904791517191859678
+      spray_gradient_smooth_5: -670630280260050010
+      spray_gradient_smooth_50: -3450010436708294209
+      spray_gradient_smooth_51: -4620934562869363423
+      spray_gradient_smooth_52: 8959515006641150549
+      spray_gradient_smooth_53: -1490254986006482922
+      spray_gradient_smooth_54: -7107246825207779857
+      spray_gradient_smooth_55: 3382180455129114513
+      spray_gradient_smooth_56: -6511439324509814959
+      spray_gradient_smooth_57: 1616779511136434998
+      spray_gradient_smooth_58: -3518204317701743097
+      spray_gradient_smooth_59: 3908719377650766854
+      spray_gradient_smooth_6: -4319051439887751763
+      spray_gradient_smooth_60: 6634133383850243179
+      spray_gradient_smooth_61: 8396355434053629393
+      spray_gradient_smooth_62: 4883421178630328309
+      spray_gradient_smooth_63: -2300439100170188564
+      spray_gradient_smooth_64: 668676828306068016
+      spray_gradient_smooth_65: -1779814549259979369
+      spray_gradient_smooth_66: 8953905755407237179
+      spray_gradient_smooth_67: 1437227210302496555
+      spray_gradient_smooth_68: 4977761355950774007
+      spray_gradient_smooth_69: -6500000569347649967
+      spray_gradient_smooth_7: 5033448605143996583
+      spray_gradient_smooth_70: -8019573070657011369
+      spray_gradient_smooth_71: 770423521798474648
+      spray_gradient_smooth_72: 5869039713760484346
+      spray_gradient_smooth_73: 1828470507550695941
+      spray_gradient_smooth_74: 5909971891441790098
+      spray_gradient_smooth_75: -6796266093753164608
+      spray_gradient_smooth_76: -5810688130885771972
+      spray_gradient_smooth_77: -6720412782225700348
+      spray_gradient_smooth_78: 1850350840588324819
+      spray_gradient_smooth_79: 5824969358702866234
+      spray_gradient_smooth_8: -5678893850023176995
+      spray_gradient_smooth_80: 5036055663122397453
+      spray_gradient_smooth_81: -6702147067212401904
+      spray_gradient_smooth_82: 554906653442288133
+      spray_gradient_smooth_83: 7421459060760024590
+      spray_gradient_smooth_84: 8536645483627621109
+      spray_gradient_smooth_85: -5318715228348543561
+      spray_gradient_smooth_86: 6675427858246317351
+      spray_gradient_smooth_87: 6654762200116323348
+      spray_gradient_smooth_88: 8967190894423455366
+      spray_gradient_smooth_89: 2035221096139978976
+      spray_gradient_smooth_9: -5707352050127611412
+      spray_gradient_smooth_90: 8879998252107330692
+      spray_gradient_smooth_91: -3653439318990422576
+      spray_gradient_smooth_92: 467494953052046112
+      spray_gradient_smooth_93: 8669354329383413674
+      spray_gradient_smooth_94: -4945854696481617310
+      spray_gradient_smooth_95: -3004838202811858458
+      spray_gradient_smooth_96: 5280944265259318226
+      spray_gradient_smooth_97: 5630486725169264062
+      spray_gradient_smooth_98: -1486708788017150303
+      spray_gradient_smooth_99: 1863807145490656104
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

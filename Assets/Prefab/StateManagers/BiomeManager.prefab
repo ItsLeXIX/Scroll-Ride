@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4693975715623076746
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4545317398030490113}
+  - component: {fileID: 438362816027900339}
+  m_Layer: 0
+  m_Name: BiomeManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4545317398030490113
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4693975715623076746}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 7.14895, y: -2.47573, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &438362816027900339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4693975715623076746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbcd71c16d4d51f46a20b3e219f46e15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BiomeManager
+  biomes:
+  - type: 0
+    backgroundColor: {r: 0.10588236, g: 0.49411768, b: 0.09411766, a: 0}
+    leftSprites:
+    - {fileID: 130424535616184999, guid: ac9e0b598b6950e4ebb09745af2c1408, type: 3}
+    - {fileID: -4033327311271660240, guid: f90dbf94c721f1a438f4777164c2712d, type: 3}
+    - {fileID: 7441035824234018936, guid: 0485a1971df5b8a4e848317cd49caabe, type: 3}
+    rightSprites:
+    - {fileID: 130424535616184999, guid: ac9e0b598b6950e4ebb09745af2c1408, type: 3}
+    - {fileID: -4033327311271660240, guid: f90dbf94c721f1a438f4777164c2712d, type: 3}
+    - {fileID: 7441035824234018936, guid: 0485a1971df5b8a4e848317cd49caabe, type: 3}
+  - type: 1
+    backgroundColor: {r: 0.10588236, g: 0.49411768, b: 0.09411766, a: 0}
+    leftSprites:
+    - {fileID: -2809850396126590351, guid: 5ec7e1c4823f78b4484b96ac4c3f76cd, type: 3}
+    - {fileID: -2809850396126590351, guid: 5ec7e1c4823f78b4484b96ac4c3f76cd, type: 3}
+    rightSprites:
+    - {fileID: -2809850396126590351, guid: 5ec7e1c4823f78b4484b96ac4c3f76cd, type: 3}
+    - {fileID: -2809850396126590351, guid: 5ec7e1c4823f78b4484b96ac4c3f76cd, type: 3}
+  minBiomeLength: 5
+  maxBiomeLength: 5
+  spawnInterval: 0.3
+  sideOffset: 6.5
+  scrollSpeed: 20
+  mainCamera: {fileID: 0}
+  carTransform: {fileID: 0}
+  colorLerpSpeed: 2
+  globalLight: {fileID: 0}
